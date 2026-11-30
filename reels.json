@@ -1,0 +1,14 @@
+{
+  "_comment": "Map each reel/media ID (run `npm run media` to list them) to a public 'reply' and a private 'dm'. Leave out 'reply' or 'dm' to skip that one for the reel. A plain string instead of an object is used for both. 'default' covers reels not listed here; remove it to stay silent on them.",
+  "default": {
+    "reply": "Thanks so much for watching and commenting!"
+  },
+  "17900000000000000": {
+    "reply": "Thanks for the love! Check your DMs for the link.",
+    "dm": "Hi! Here's the link you asked about: https://example.com"
+  },
+  "17900000000000001": {
+    "reply": "Appreciate you! Sent you the guide in DMs.",
+    "dm": "Here's the full guide: https://example.com/guide"
+  }
+}
